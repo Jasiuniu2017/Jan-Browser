@@ -2,7 +2,7 @@
 
 **Status:** Archived / End of Life  
 **Active Years:** 2025 – 2026  
-**Successor:** [Hyper search](https://github.com)
+**Successor:** [Hyper search](https://hyper-search-swift.base44.app)
 
 ---
 
@@ -16,7 +16,7 @@ As of 2026, active development, bug fixes, and feature updates for Jan Browser h
 
 Rather than continuing to maintain Jan Browser as a standalone HTML browser, all development efforts have transitioned to **Hyper search**—a new project built to deliver a faster, cleaner, and more modern browsing and search experience.
 
-* 👉 **Check out the new project here:** [Hyper search Repository](https://github.com)
+* 👉 **Check out the new project here:** [Hyper search Repository]https://hyper-search-swift.base44.app)
 
 ## What This Means for Users & Contributors
 
